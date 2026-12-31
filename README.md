@@ -4,9 +4,11 @@ I'm a Computer Science graduate building a portfolio of practical, well-document
 
 I'm interested in how complete products are built — from clean user interfaces and reliable APIs to databases, testing, and deployment.
 
-## Featured project
+## Featured projects
 
 - **[FasalMunafa](https://github.com/muneeebmalik/fasal-munafa)** — a pre-season crop profit, break-even and risk planner for Pakistani farmers, with batai/share and udhaar-cost modelling, Monte Carlo risk simulation, and Urdu voice cost entry. **[Live demo](https://muneeebmalik.github.io/fasal-munafa/)**
+
+- **[SkillMatch AI](https://github.com/muneeebmalik/Resume-Skill-Matcher)** — an AI-powered resume parser and intelligent skill matching system: PDF/DOCX parsing, related-skill partial credit, transparent match scoring, and candidate ranking, with a FastAPI backend. **[Live demo](https://muneeebmalik.github.io/Resume-Skill-Matcher/)**
 
 ## What I'm building
 
