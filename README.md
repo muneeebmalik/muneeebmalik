@@ -1,0 +1,30 @@
+# Hi, I'm Muneeb Asif 👋
+
+I'm a Computer Science graduate building a portfolio of practical, well-documented software projects.
+
+I'm interested in how complete products are built — from clean user interfaces and reliable APIs to databases, testing, and deployment.
+
+## What I'm building
+
+I'm currently working on a series of portfolio projects covering:
+
+- **Full-stack web development** — complete applications with authentication, databases, and deployed demos
+- **Backend engineering** — REST APIs with caching, rate limiting, background jobs, and automated tests
+- **Real-time systems** — WebSocket-based features such as live chat and collaboration
+- **Data and machine learning** — practical tools that turn data into useful products
+- **Computer science fundamentals** — building core systems such as search engines and key-value stores from scratch
+
+## How I like to build
+
+- Small, meaningful commits that show how a project evolved
+- Clear READMEs with setup instructions, screenshots, and architecture notes
+- Tests and CI where they add real confidence
+- Honest documentation of trade-offs and what I learned
+
+## Currently
+
+Building my first portfolio project and documenting the process here on GitHub.
+
+---
+
+*This profile is a work in progress — new projects will be pinned here as they're completed.*
