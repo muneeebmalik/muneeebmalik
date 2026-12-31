@@ -4,6 +4,10 @@ I'm a Computer Science graduate building a portfolio of practical, well-document
 
 I'm interested in how complete products are built — from clean user interfaces and reliable APIs to databases, testing, and deployment.
 
+## Featured project
+
+- **[FasalMunafa](https://github.com/muneeebmalik/fasal-munafa)** — a pre-season crop profit, break-even and risk planner for Pakistani farmers, with batai/share and udhaar-cost modelling, Monte Carlo risk simulation, and Urdu voice cost entry. **[Live demo](https://muneeebmalik.github.io/fasal-munafa/)**
+
 ## What I'm building
 
 I'm currently working on a series of portfolio projects covering:
@@ -23,7 +27,7 @@ I'm currently working on a series of portfolio projects covering:
 
 ## Currently
 
-Building my first portfolio project and documenting the process here on GitHub.
+Building portfolio projects and documenting the process here on GitHub.
 
 ---
 
