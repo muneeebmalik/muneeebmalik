@@ -10,6 +10,8 @@ I'm interested in how complete products are built — from clean user interfaces
 
 - **[SkillMatch AI](https://github.com/muneeebmalik/Resume-Skill-Matcher)** — an AI-powered resume parser and intelligent skill matching system with a four-page interface (Analyze, Report, Ranking, Compare): PDF/DOCX parsing, 170+ skill dictionary, skill-depth evidence, TF-IDF semantic similarity, resume quality audit, bulk upload, charts, saved jobs and history, plus a FastAPI backend with MongoDB/SQLite. **[Live demo](https://muneeebmalik.github.io/Resume-Skill-Matcher/)**
 
+- **[BugMark](https://github.com/muneeebmalik/BugMark)** — my final-year project: a Chrome extension that captures bugs from any web page (screenshot annotation, network + console logs) and sends them to a team dashboard with inbox triage, smart severity/root-cause suggestions, SLA tracking and a kanban board, plus a FastAPI backend with JWT auth. **[Live demo](https://muneeebmalik.github.io/BugMark/)**
+
 ## What I'm building
 
 I'm currently working on a series of portfolio projects covering:
