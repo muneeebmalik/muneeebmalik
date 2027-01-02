@@ -20,6 +20,8 @@ A posture and exercise form checker that runs in the browser. Your webcam feed g
 
 [Live demo](https://muneeebmalik.github.io/Pose-Fit/) · [Repository](https://github.com/muneeebmalik/Pose-Fit)
 
+![PoseFit home screen](https://raw.githubusercontent.com/muneeebmalik/Pose-Fit/main/docs/screenshots/home.svg)
+
 ### SkillMatch AI
 
 Upload a resume, paste a job description, and get a match score with the reasoning shown. It knows 178 skills, weighs how deeply each one is evidenced, and adds TF-IDF similarity on top. Recruiters can rank and compare several candidates at once.
