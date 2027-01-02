@@ -1,28 +1,41 @@
 # Hi, I'm Muneeb Asif 👋
 
-Computer Science graduate (IISAT, Gujranwala) building practical, well-documented software products — clean interfaces, reliable APIs, databases, tests and live demos.
+Computer Science graduate (IISAT, Gujranwala) building practical, well-documented
+software products — clean interfaces, reliable APIs, databases, tests, CI and live demos.
 
 ## Featured projects
 
-### 📍 [BugMark](https://github.com/muneeebmalik/BugMark) — Find it, track it, fix it
-My final-year project, rebuilt and expanded: a Chrome extension (capture, annotate, network + console logs, offline queue) connected to a full dashboard with workspaces, projects, role-based access (Project Lead / Admin / Developer / Tester), smart triage, analytics with donut + trend charts, sprint planning, SLA tracking, guest reporter link and a FastAPI backend with JWT auth (MongoDB/SQLite).
-**[Live demo](https://muneeebmalik.github.io/BugMark/)**
+### 📍 BugMark — Find it, track it, fix it
+Chrome extension + team dashboard for visual bug reporting with screenshot,
+network and console evidence, smart triage, analytics and SLA tracking.
+Final-year project with Muhammad Hashir and Umar Ijaz, supervised by Ms. Malaika Pasha.
 
-### 🎯 [SkillMatch AI](https://github.com/muneeebmalik/Resume-Skill-Matcher)
-AI-powered resume parser and intelligent skill matching: PDF/DOCX parsing in the browser, 170+ skills with depth scoring, TF-IDF semantic similarity, resume quality audit, candidate ranking and comparison, saved jobs and history — with a FastAPI backend.
-**[Live demo](https://muneeebmalik.github.io/Resume-Skill-Matcher/)**
+[Live demo](https://muneeebmalik.github.io/BugMark/?demo=1) · [Repository](https://github.com/muneeebmalik/BugMark)
 
-### 🌾 [FasalMunafa](https://github.com/muneeebmalik/fasal-munafa)
-Pre-season crop profit, break-even and risk planner for Pakistani farmers: batai/share and udhaar-cost modelling, Monte Carlo risk simulation, Urdu voice cost entry, Urdu RTL interface and offline PWA — with a FastAPI backend.
-**[Live demo](https://muneeebmalik.github.io/fasal-munafa/)**
+![BugMark dashboard](https://raw.githubusercontent.com/muneeebmalik/BugMark/main/docs/screenshots/dashboard.jpg)
+
+### 🎯 SkillMatch AI — Upload a resume, paste a job, get a score you can explain
+AI resume parser and skill-matching platform: 178 skills, depth scoring,
+TF-IDF similarity, candidate ranking and comparison, quality audit.
+
+[Live demo](https://muneeebmalik.github.io/Resume-Skill-Matcher/) · [Repository](https://github.com/muneeebmalik/Resume-Skill-Matcher)
+
+![SkillMatch AI report](https://raw.githubusercontent.com/muneeebmalik/Resume-Skill-Matcher/main/docs/screenshots/result.jpg)
+
+### 🌾 FasalMunafa — Know your munafa before you sow
+Pre-season crop profit, break-even and Monte Carlo risk planner for Pakistani
+farmers, with batai and udhaar modelling and Urdu voice cost entry.
+
+[Live demo](https://muneeebmalik.github.io/fasal-munafa/) · [Repository](https://github.com/muneeebmalik/fasal-munafa)
+
+![FasalMunafa planner](https://raw.githubusercontent.com/muneeebmalik/fasal-munafa/main/docs/screenshots/home.jpg)
+
+## Tech I work with
+JavaScript · Python · FastAPI · MongoDB / SQLite · Chrome Extensions (MV3) ·
+GitHub Actions · HTML/CSS · PWA
 
 ## How I like to build
-
 - Small, meaningful commits that show how a project evolved
-- Clear READMEs with setup instructions, screenshots and architecture notes
+- Clear READMEs with screenshots, diagrams and setup instructions
 - Tests and CI where they add real confidence
 - Honest documentation of trade-offs and limitations
-
-## Currently
-
-Building portfolio projects and documenting the process here on GitHub.
