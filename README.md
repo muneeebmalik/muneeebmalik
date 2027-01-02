@@ -2,8 +2,6 @@
 
 I finished my BS in Computer Science at IISAT in Gujranwala. Most of what I build starts from a problem I have seen up close, and I like taking a project all the way to a live demo that someone can actually click through.
 
-You can read my CV here: [Muneeb-Asif-CV.pdf](https://github.com/muneeebmalik/muneeebmalik/blob/main/Muneeb-Asif-CV.pdf)
-
 ## Projects
 
 ### BugMark
