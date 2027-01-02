@@ -1,41 +1,43 @@
-# Hi, I'm Muneeb Asif 👋
+# Hi, I'm Muneeb Asif
 
-Computer Science graduate (IISAT, Gujranwala) building practical, well-documented
-software products — clean interfaces, reliable APIs, databases, tests, CI and live demos.
+I finished my BS in Computer Science at IISAT in Gujranwala. Most of what I build starts from a problem I have seen up close, and I like taking a project all the way to a live demo that someone can actually click through.
 
-## Featured projects
+## Projects
 
-### 📍 BugMark — Find it, track it, fix it
-Chrome extension + team dashboard for visual bug reporting with screenshot,
-network and console evidence, smart triage, analytics and SLA tracking.
-Final-year project with Muhammad Hashir and Umar Ijaz, supervised by Ms. Malaika Pasha.
+### BugMark
+
+My final year project, built with Muhammad Hashir and Umar Ijaz under Ms. Malaika Pasha. It is a Chrome extension and team dashboard for reporting bugs with evidence attached: screenshots, network requests and console logs. The dashboard handles workspaces, boards, analytics and SLA tracking.
 
 [Live demo](https://muneeebmalik.github.io/BugMark/?demo=1) · [Repository](https://github.com/muneeebmalik/BugMark)
 
 ![BugMark dashboard](https://raw.githubusercontent.com/muneeebmalik/BugMark/main/docs/screenshots/dashboard.jpg)
 
-### 🎯 SkillMatch AI — Upload a resume, paste a job, get a score you can explain
-AI resume parser and skill-matching platform: 178 skills, depth scoring,
-TF-IDF similarity, candidate ranking and comparison, quality audit.
+### PoseFit
+
+A posture and exercise form checker that runs in the browser. Your webcam feed goes through TensorFlow.js MoveNet on your own machine, so no video is uploaded anywhere. It watches desk posture, counts squats and push-ups, and talks back with voice cues when your form slips.
+
+[Live demo](https://muneeebmalik.github.io/Pose-Fit/) · [Repository](https://github.com/muneeebmalik/Pose-Fit)
+
+### SkillMatch AI
+
+Upload a resume, paste a job description, and get a match score with the reasoning shown. It knows 178 skills, weighs how deeply each one is evidenced, and adds TF-IDF similarity on top. Recruiters can rank and compare several candidates at once.
 
 [Live demo](https://muneeebmalik.github.io/Resume-Skill-Matcher/) · [Repository](https://github.com/muneeebmalik/Resume-Skill-Matcher)
 
 ![SkillMatch AI report](https://raw.githubusercontent.com/muneeebmalik/Resume-Skill-Matcher/main/docs/screenshots/result.jpg)
 
-### 🌾 FasalMunafa — Know your munafa before you sow
-Pre-season crop profit, break-even and Monte Carlo risk planner for Pakistani
-farmers, with batai and udhaar modelling and Urdu voice cost entry.
+### FasalMunafa
+
+A crop profit planner for Pakistani farmers, made for deciding before sowing rather than counting losses after harvest. It models batai splits and udhaar markup, works out break-even price and yield, and runs a Monte Carlo simulation over 2,000 seasons to show the risk. Costs can be entered by voice in Urdu.
 
 [Live demo](https://muneeebmalik.github.io/fasal-munafa/) · [Repository](https://github.com/muneeebmalik/fasal-munafa)
 
 ![FasalMunafa planner](https://raw.githubusercontent.com/muneeebmalik/fasal-munafa/main/docs/screenshots/home.jpg)
 
 ## Tech I work with
-JavaScript · Python · FastAPI · MongoDB / SQLite · Chrome Extensions (MV3) ·
-GitHub Actions · HTML/CSS · PWA
+
+JavaScript, TypeScript, React, Python, FastAPI, TensorFlow.js, MongoDB, SQLite, Chrome Extensions (MV3), GitHub Actions, HTML/CSS and PWA.
 
 ## How I like to build
-- Small, meaningful commits that show how a project evolved
-- Clear READMEs with screenshots, diagrams and setup instructions
-- Tests and CI where they add real confidence
-- Honest documentation of trade-offs and limitations
+
+I commit in small steps so the history shows how a project grew. READMEs get screenshots and setup instructions because I know how annoying an undocumented repo is. Tests and CI go in where they earn their keep. When something has a limitation, I would rather write it down than hide it.
